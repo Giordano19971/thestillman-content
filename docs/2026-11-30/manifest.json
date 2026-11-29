@@ -1232,6 +1232,49 @@
         }
       ],
       "music": "cinematic-piano-cello.mp3"
+    },
+    "wed-reel": {
+      "date": "2026-12-02",
+      "time": "19:30",
+      "type": "reel",
+      "platforms": [
+        "instagram",
+        "tiktok"
+      ],
+      "caption": "Learn the names. One question each. Listen.\n\n#dating #relationships #socialskills #thestillman #quietconfidence",
+      "title": "Meeting her friends for the first time",
+      "tiktok_title": "Meeting her friends for the first time",
+      "video": "https://giordano19971.github.io/thestillman-content/2026-11-30/wed-reel.mp4",
+      "cover": "https://giordano19971.github.io/thestillman-content/2026-11-30/wed-reel-cover.jpg",
+      "duration": 25.19,
+      "broll_credits": [
+        {
+          "pixabay_id": 228263,
+          "author": "kurt_BID",
+          "url": "https://pixabay.com/videos/id-228263/"
+        },
+        {
+          "pixabay_id": 253902,
+          "author": "Edwincano",
+          "url": "https://pixabay.com/videos/id-253902/"
+        },
+        {
+          "pixabay_id": 232937,
+          "author": "Engin_Akyurt",
+          "url": "https://pixabay.com/videos/id-232937/"
+        },
+        {
+          "pixabay_id": 186707,
+          "author": "ghasoub",
+          "url": "https://pixabay.com/videos/id-186707/"
+        },
+        {
+          "pixabay_id": 145582,
+          "author": "Nick_the_Photographer",
+          "url": "https://pixabay.com/videos/id-145582/"
+        }
+      ],
+      "music": "lofi-rhodes.mp3"
     }
   },
   "pexels_used": [
@@ -1245,6 +1288,7 @@
     "pb137263",
     "pb137265",
     "pb14385",
+    "pb145582",
     "pb148196",
     "pb148204",
     "pb148208",
@@ -1257,6 +1301,7 @@
     "pb177081",
     "pb177164",
     "pb17732",
+    "pb186707",
     "pb19677",
     "pb199623",
     "pb200941",
@@ -1270,8 +1315,10 @@
     "pb217605",
     "pb218504",
     "pb222039",
+    "pb228263",
     "pb231166",
     "pb23258",
+    "pb232937",
     "pb236256",
     "pb237504",
     "pb238449",
@@ -1279,6 +1326,7 @@
     "pb238823",
     "pb24602",
     "pb24603",
+    "pb253902",
     "pb258794",
     "pb27230",
     "pb28860",

@@ -1,9 +1,0 @@
-wed-reel: RuntimeError: HTTP 503 from https://pixabay.com/api/videos/: <html>
-<head><title>503 Service Temporarily Unavailable</title></head>
-<body>
-<center><h1>503 Service Temporarily Unavailable</h1></center>
-<hr><center>nginx/1.31.8</center>
-</body>
-</html>
-
-pixabay key: len=34 format_ok=False
