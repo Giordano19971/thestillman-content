@@ -1,0 +1,1191 @@
+week: 2026-11-30
+# Times are Europe/Rome. Every day: carousels 10:30 + 16:30, reels 13:30 (mid), 19:30 (core), 23:30 (30-Day Rebuild, days 13-19).
+posts:
+- id: mon-carousel-am
+  type: carousel
+  date: 2026-11-30
+  time: '10:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 4 signs he stopped seeking approval
+  slides:
+  - kind: cover
+    title: 4 signs he stopped seeking approval
+    subtitle: Small changes. Everyone feels them.
+  - kind: point
+    num: 1
+    title: He asks less 'is that ok?'
+    body: He states the plan. Then listens.
+  - kind: point
+    num: 2
+    title: He lets silence sit.
+    body: No filling every pause to please.
+  - kind: point
+    num: 3
+    title: He disagrees out loud.
+    body: Politely. Once. Without a speech.
+  - kind: point
+    num: 4
+    title: He leaves when he's done.
+    body: No asking if it's fine to go.
+  - kind: cta
+    title: Save this for a reset day.
+    button: Save
+  caption: 'Approval is nice. He doesn''t need it.
+
+
+    Save it for a reset day.
+
+
+    #selfworth #confidence #thestillman #quietconfidence'
+- id: mon-mid
+  type: reel
+  date: 2026-11-30
+  time: '13:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: One slow nod, not ten
+  voiceover: Ten fast nods look like begging for approval. A still man listens without bobbing his head.
+    Chin level. Eyes steady. When he agrees... one slow nod. That's it. It says he heard. Not that he
+    needs to be liked. Follow for one small rep a day.
+  highlight:
+  - nods
+  - approval
+  - level
+  - slow
+  - heard
+  broll:
+  - man listening coffee shop from behind
+  - two coffee cups table
+  - city street morning
+  - hands on table cafe
+  - office window skyline
+  caption: 'One slow nod says more than ten fast ones.
+
+
+    #bodylanguage #listening #presence #thestillman #quietconfidence'
+  tiktok_title: One slow nod, not ten
+- id: mon-carousel-pm
+  type: carousel
+  date: 2026-11-30
+  time: '16:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'Video call presence: 4 rules'
+  slides:
+  - kind: cover
+    title: 'Video call presence: 4 rules'
+    subtitle: The camera reads him before he speaks.
+  - kind: point
+    num: 1
+    title: Camera at eye level.
+    body: Stack books. Never film up the nose.
+  - kind: point
+    num: 2
+    title: Light in front, not behind.
+    body: A window behind him hides his face.
+  - kind: point
+    num: 3
+    title: Lean back between points.
+    body: Lean in only to make one.
+  - kind: point
+    num: 4
+    title: Look at the lens to land it.
+    body: For one sentence. Then back to them.
+  - kind: cta
+    title: Save this before the next call.
+    button: Save
+  caption: 'On screen, stillness reads as confidence.
+
+
+    Save it before the next call.
+
+
+    #bodylanguage #remotework #career #thestillman'
+- id: mon-reel
+  type: reel
+  date: 2026-11-30
+  time: '19:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: A room full of strangers
+  voiceover: A room full of strangers. He walked in anyway. He didn't hide behind his phone or the snacks.
+    He found the one person standing alone. 'Do you know anyone here?' Usually... they don't either. Now
+    there are two. Every room shrinks after one conversation. Follow for one small rep a day.
+  highlight:
+  - strangers
+  - walked
+  - alone
+  - two
+  - conversation
+  broll:
+  - party crowd silhouette
+  - man walking into bar from behind
+  - city night street lights
+  - drinks table party
+  - friends talking night bar
+  caption: 'Find the one standing alone. Start there.
+
+
+    #socialskills #confidence #nerves #thestillman #quietconfidence'
+  tiktok_title: A room full of strangers
+- id: mon-late
+  type: reel
+  date: 2026-11-30
+  time: '23:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Day 13 · Walking slower
+  voiceover: Rushed steps make every man look late. Day thirteen... he walks at eighty percent speed.
+    The street. The office. The supermarket. Longer stride, slower rhythm. Head up, eyes forward. Nobody
+    is chasing him. And people notice the man who isn't hurrying. Day fourteen tomorrow. Follow so you
+    don't miss it.
+  highlight:
+  - rushed
+  - eighty
+  - stride
+  - chasing
+  - hurrying
+  broll:
+  - 'img: empty street dawn'
+  - 'img: marble statue standing'
+  - 'img: stone path light'
+  - 'img: marble bust profile'
+  - 'img: long corridor light'
+  - 'img: mountain road'
+  - 'img: classical sculpture dark'
+  - 'img: city night street'
+  caption: 'The 30-Day Rebuild — Day 13. Eighty percent speed. Nobody is chasing him.
+
+
+    #30dayrebuild #bodylanguage #presence #thestillman'
+  tiktok_title: Day 13 · Walking slower
+  caption_words: 3
+  caption_lower: true
+  caption_style: serif_italic
+  grade: mono
+  allow_statues: true
+- id: tue-carousel-am
+  type: carousel
+  date: 2026-12-01
+  time: '10:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'Family dinner questions: 4 calm answers'
+  slides:
+  - kind: cover
+    title: 'Family dinner questions: 4 calm answers'
+    subtitle: For the questions everyone asks in December.
+  - kind: point
+    num: 1
+    title: '''Seeing anyone?'''
+    body: '''Not right now. I''ll tell you first.'''
+  - kind: point
+    num: 2
+    title: '''When''s the promotion?'''
+    body: '''Working on it. How''s your year been?'''
+  - kind: point
+    num: 3
+    title: '''Still at that job?'''
+    body: '''Yes. Here''s what I like about it.'''
+  - kind: point
+    num: 4
+    title: '''You look tired.'''
+    body: '''Long week. Glad to be here.'''
+  - kind: cta
+    title: Save this for the holidays.
+    button: Save
+  caption: 'Short answer. Warm tone. Change the subject.
+
+
+    Save it for the holidays.
+
+
+    #family #holidays #conversation #thestillman'
+- id: tue-mid
+  type: reel
+  date: 2026-12-01
+  time: '13:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: The boring workout still counts
+  voiceover: The boring workout is the one that counts. No energy. No song that hits. He goes anyway.
+    Twenty minutes minimum... that's the deal. Most nights it turns into forty. Some nights it stays twenty.
+    The streak stays alive. Discipline is mostly showing up tired. Follow for one small rep a day.
+  highlight:
+  - boring
+  - anyway
+  - twenty
+  - streak
+  - tired
+  broll:
+  - gym dumbbells close up
+  - man running night street from behind
+  - gym empty evening
+  - sneakers tying laces
+  - rain window night city
+  caption: 'Twenty minutes minimum. The streak stays alive.
+
+
+    #discipline #gym #consistency #thestillman #quietconfidence'
+  tiktok_title: The boring workout still counts
+- id: tue-carousel-pm
+  type: carousel
+  date: 2026-12-01
+  time: '16:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 5 nervous habits to drop in meetings
+  slides:
+  - kind: cover
+    title: 5 nervous habits to drop in meetings
+    subtitle: The room notices before he speaks.
+  - kind: point
+    num: 1
+    title: Clicking the pen.
+    body: Put it down until he writes.
+  - kind: point
+    num: 2
+    title: Bouncing the knee.
+    body: Both feet flat on the floor.
+  - kind: point
+    num: 3
+    title: Checking the phone.
+    body: Face down, out of reach.
+  - kind: point
+    num: 4
+    title: Touching his face.
+    body: Hands rest on the table.
+  - kind: point
+    num: 5
+    title: Over-nodding.
+    body: One slow nod is enough.
+  - kind: cta
+    title: Save this before Monday's meeting.
+    button: Save
+  caption: 'Stillness in a meeting is noticed.
+
+
+    Save it before Monday''s meeting.
+
+
+    #bodylanguage #career #meetings #thestillman'
+- id: tue-reel
+  type: reel
+  date: 2026-12-01
+  time: '19:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: When someone calls his name
+  voiceover: Someone calls his name across the room. He doesn't jump. He doesn't spin around. He turns
+    his head first... then his shoulders... slowly. His eyes arrive before his smile. One second longer.
+    And it reads as a man nothing startles. Follow for one small rep a day.
+  highlight:
+  - calls
+  - jump
+  - head
+  - shoulders
+  - startles
+  broll:
+  - man silhouette turning window
+  - office corridor walking from behind
+  - city street crowd walking
+  - man standing bar silhouette
+  - night city lights blur
+  caption: 'Head first. Then shoulders. Slowly.
+
+
+    #bodylanguage #presence #calm #thestillman #quietconfidence'
+  tiktok_title: When someone calls his name
+- id: tue-late
+  type: reel
+  date: 2026-12-01
+  time: '23:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Day 14 · The week-two review
+  voiceover: Two weeks in. Time for an honest look. Day fourteen... he opens the three lines from day
+    one. Where he shrinks. Where he rushes. Where he waits for permission. He marks the one that moved.
+    Just one. Week three is about other people. Week three starts tomorrow. Follow so you don't miss it.
+  highlight:
+  - honest
+  - lines
+  - shrinks
+  - moved
+  - people
+  broll:
+  - 'img: notebook pen candle dark'
+  - 'img: marble statue face'
+  - 'img: old map desk'
+  - 'img: marble bust light'
+  - 'img: stone stairs light'
+  - 'img: night window city'
+  - 'img: classical sculpture shadow'
+  - 'img: mountain path dawn'
+  caption: 'The 30-Day Rebuild — Day 14. Two weeks. Mark the one that moved.
+
+
+    #30dayrebuild #selfimprovement #reflection #thestillman'
+  tiktok_title: Day 14 · The week-two review
+  caption_words: 3
+  caption_lower: true
+  caption_style: serif_italic
+  grade: mono
+  allow_statues: true
+- id: wed-carousel-am
+  type: carousel
+  date: 2026-12-02
+  time: '10:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'When she''s upset: 4 things to say'
+  slides:
+  - kind: cover
+    title: 'When she''s upset: 4 things to say'
+    subtitle: Not fixing. Steadying.
+  - kind: point
+    num: 1
+    title: '''That sounds hard.'''
+    body: Name it before solving anything.
+  - kind: point
+    num: 2
+    title: '''Advice or just listening?'''
+    body: Then do exactly what she says.
+  - kind: point
+    num: 3
+    title: '''I''m here. Take your time.'''
+    body: Calm beats clever.
+  - kind: point
+    num: 4
+    title: '''What would help tonight?'''
+    body: One small thing, done well.
+  - kind: cta
+    title: Save this for the hard nights.
+    button: Save
+  caption: 'Steady men are a safe place.
+
+
+    Save it for the hard nights.
+
+
+    #relationships #love #communication #thestillman'
+- id: wed-mid
+  type: reel
+  date: 2026-12-02
+  time: '13:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: One sentence, not twenty rehearsals
+  voiceover: Twenty rehearsals. The call still went sideways. Now, before a hard call, he writes one sentence.
+    The one thing he needs to say. Nothing else. Then he dials. The rest... he handles live. Overthinking
+    prepares for everything. One sentence prepares for what matters. Follow for one small rep a day.
+  highlight:
+  - rehearsals
+  - one
+  - sentence
+  - live
+  - matters
+  broll:
+  - notebook pen writing desk
+  - hands holding phone desk
+  - desk lamp night
+  - man window city night silhouette
+  - coffee cup desk morning
+  caption: 'One sentence, not twenty rehearsals.
+
+
+    #overthinking #confidence #mindset #thestillman #quietconfidence'
+  tiktok_title: One sentence, not twenty rehearsals
+- id: wed-carousel-pm
+  type: carousel
+  date: 2026-12-02
+  time: '16:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'Disagreeing calmly: 4 phrases'
+  slides:
+  - kind: cover
+    title: 'Disagreeing calmly: 4 phrases'
+    subtitle: Hold the view. Keep the room.
+  - kind: point
+    num: 1
+    title: '''I see it differently.'''
+    body: Then one reason, not five.
+  - kind: point
+    num: 2
+    title: '''Help me understand your side.'''
+    body: Curiosity lowers the temperature.
+  - kind: point
+    num: 3
+    title: '''We can disagree on this.'''
+    body: Not every point needs a winner.
+  - kind: point
+    num: 4
+    title: '''Let me think and come back.'''
+    body: Time is allowed.
+  - kind: cta
+    title: Save this for the next debate.
+    button: Save
+  caption: 'Calm disagreement earns respect.
+
+
+    Save it for the next debate.
+
+
+    #communication #boundaries #thestillman #quietconfidence'
+- id: wed-reel
+  type: reel
+  date: 2026-12-02
+  time: '19:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Meeting her friends for the first time
+  voiceover: Meeting her friends is a quiet interview. He doesn't perform. He doesn't try to be the funniest.
+    He learns every name. He asks each friend one real question. And he lets her see him listening. Nobody
+    quotes his jokes later. They'll say he was easy to be around. Follow for one small rep a day.
+  highlight:
+  - friends
+  - perform
+  - name
+  - question
+  - listening
+  broll:
+  - friends dinner table hands
+  - wine glasses table evening
+  - restaurant evening lights
+  - friends walking street night
+  - city night street
+  caption: 'Learn the names. One question each. Listen.
+
+
+    #dating #relationships #socialskills #thestillman #quietconfidence'
+  tiktok_title: Meeting her friends for the first time
+- id: wed-late
+  type: reel
+  date: 2026-12-02
+  time: '23:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Day 15 · The first word
+  voiceover: Week three is about connection. Day fifteen... he speaks first. Once today. The barista.
+    A neighbour. Someone in the lift. Nothing clever. 'Morning. Busy day?' That's enough. The first word
+    is the hardest... and it gets lighter every time. Day sixteen tomorrow. Follow so you don't miss it.
+  highlight:
+  - connection
+  - first
+  - barista
+  - clever
+  - lighter
+  broll:
+  - 'img: coffee cup counter morning'
+  - 'img: marble statue face'
+  - 'img: city street morning'
+  - 'img: marble bust profile'
+  - 'img: cafe window light'
+  - 'img: stone sculpture light'
+  - 'img: classical sculpture dark'
+  - 'img: sunrise city'
+  caption: 'The 30-Day Rebuild — Day 15. Speak first. Once today.
+
+
+    #30dayrebuild #socialskills #connection #thestillman'
+  tiktok_title: Day 15 · The first word
+  caption_words: 3
+  caption_lower: true
+  caption_style: serif_italic
+  grade: mono
+  allow_statues: true
+- id: thu-carousel-am
+  type: carousel
+  date: 2026-12-03
+  time: '10:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'Walking into a bar alone: 4 rules'
+  slides:
+  - kind: cover
+    title: 'Walking into a bar alone: 4 rules'
+    subtitle: Arrive like he's meant to be there.
+  - kind: point
+    num: 1
+    title: Pause at the door.
+    body: Two seconds. Scan, then walk.
+  - kind: point
+    num: 2
+    title: Go straight to the bar.
+    body: Order first. Settle in.
+  - kind: point
+    num: 3
+    title: Phone stays in the pocket.
+    body: Look around, not down.
+  - kind: point
+    num: 4
+    title: Talk to the bartender.
+    body: The first easy conversation.
+  - kind: cta
+    title: Save this for Friday night.
+    button: Save
+  caption: 'Alone is not lonely when he''s calm.
+
+
+    Save it for Friday night.
+
+
+    #bodylanguage #confidence #thestillman #quietconfidence'
+- id: thu-mid
+  type: reel
+  date: 2026-12-03
+  time: '13:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Weight on both feet
+  voiceover: Shifting feet tell the group he wants out. In a standing conversation, he plants both feet.
+    Hip-width. Weight even. No rocking. No leaning on one leg. Hands loose at his sides. From outside...
+    he looks like he belongs. Slowly, he starts to feel it. Follow for one small rep a day.
+  highlight:
+  - feet
+  - plants
+  - even
+  - belongs
+  - feel
+  broll:
+  - man standing feet shoes floor
+  - people standing party silhouette
+  - city sidewalk standing
+  - man standing window from behind
+  - bar evening people
+  caption: 'Both feet planted. He belongs there.
+
+
+    #bodylanguage #posture #socialskills #thestillman #quietconfidence'
+  tiktok_title: Weight on both feet
+- id: thu-carousel-pm
+  type: carousel
+  date: 2026-12-03
+  time: '16:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 4 things to start before January
+  slides:
+  - kind: cover
+    title: 4 things to start before January
+    subtitle: Quiet men start early.
+  - kind: point
+    num: 1
+    title: Ten pages a day.
+    body: December alone is a whole book.
+  - kind: point
+    num: 2
+    title: One fixed bedtime.
+    body: The new year starts the night before.
+  - kind: point
+    num: 3
+    title: A savings rule.
+    body: A small fixed amount, every week.
+  - kind: point
+    num: 4
+    title: One skill, 20 minutes.
+    body: Daily, unannounced.
+  - kind: cta
+    title: Save this and pick one today.
+    button: Save
+  caption: 'January rewards the men who started in December.
+
+
+    Save it and pick one today.
+
+
+    #quietambition #discipline #thestillman #quietconfidence'
+- id: thu-reel
+  type: reel
+  date: 2026-12-03
+  time: '19:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Feedback stung. He said thank you.
+  voiceover: The feedback stung. He said thank you. No defending. No long explanation. Just... 'Thanks.
+    What would you change first?' Then he wrote it down. That night it still stung. Fine. The next day
+    he fixed one thing. Resilient men don't feel less. They recover faster. Follow for one small rep a
+    day.
+  highlight:
+  - feedback
+  - thank
+  - change
+  - fixed
+  - recover
+  broll:
+  - office meeting room table
+  - hands writing notebook
+  - office window rain
+  - man walking office from behind
+  - city night window
+  caption: 'Thanks. What would you change first?
+
+
+    #resilience #career #mindset #thestillman #quietconfidence'
+  tiktok_title: Feedback stung. He said thank you.
+- id: thu-late
+  type: reel
+  date: 2026-12-03
+  time: '23:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Day 16 · Joining a group
+  voiceover: Standing outside the circle feels endless. Day sixteen... he joins one group conversation.
+    He steps close. Waits for a pause. Adds one line to what's already being said. No new topic. No big
+    entrance. Then he listens. Circles open for men who fit in calmly. Day seventeen tomorrow. Follow
+    so you don't miss it.
+  highlight:
+  - circle
+  - joins
+  - pause
+  - listens
+  - calmly
+  broll:
+  - 'img: people silhouette group night'
+  - 'img: marble statues group'
+  - 'img: ancient columns'
+  - 'img: marble bust profile'
+  - 'img: stone circle'
+  - 'img: candle flame dark'
+  - 'img: classical sculpture light'
+  - 'img: city night lights'
+  caption: 'The 30-Day Rebuild — Day 16. Wait for a pause. Add one line.
+
+
+    #30dayrebuild #socialskills #conversation #thestillman'
+  tiktok_title: Day 16 · Joining a group
+  caption_words: 3
+  caption_lower: true
+  caption_style: serif_italic
+  grade: mono
+  allow_statues: true
+- id: fri-carousel-am
+  type: carousel
+  date: 2026-12-04
+  time: '10:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'Meeting her parents: 4 quiet rules'
+  slides:
+  - kind: cover
+    title: 'Meeting her parents: 4 quiet rules'
+    subtitle: 'They''re asking one question: is he steady?'
+  - kind: point
+    num: 1
+    title: Firm handshake, both of them.
+    body: Eyes up. Their names, said back.
+  - kind: point
+    num: 2
+    title: Bring something small.
+    body: Flowers or dessert. Not wine only.
+  - kind: point
+    num: 3
+    title: Ask about their story.
+    body: How they met beats talking work.
+  - kind: point
+    num: 4
+    title: Help clear the table.
+    body: Actions say more than charm.
+  - kind: cta
+    title: Save this before the first visit.
+    button: Save
+  caption: 'Steady beats impressive.
+
+
+    Save it before the first visit.
+
+
+    #relationships #dating #family #thestillman'
+- id: fri-mid
+  type: reel
+  date: 2026-12-04
+  time: '13:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: The work party nobody warns about
+  voiceover: The work party is a test nobody announces. He holds one drink... all night. He talks to someone
+    outside his team. He asks two questions before talking about himself. And before leaving, he thanks
+    the host by name. On Monday, they remember the steady one. Follow for one small rep a day.
+  highlight:
+  - party
+  - one
+  - drink
+  - questions
+  - steady
+  broll:
+  - christmas party lights
+  - drinks glasses party
+  - office party people
+  - christmas lights city night
+  - man walking night street from behind
+  caption: 'One drink. Two questions. Thank the host.
+
+
+    #career #worklife #socialskills #thestillman #quietconfidence'
+  tiktok_title: The work party nobody warns about
+- id: fri-carousel-pm
+  type: carousel
+  date: 2026-12-04
+  time: '16:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'When someone is rude: 4 calm replies'
+  slides:
+  - kind: cover
+    title: 'When someone is rude: 4 calm replies'
+    subtitle: No heat. No retreat.
+  - kind: point
+    num: 1
+    title: '''Say that again?'''
+    body: Most people soften the second time.
+  - kind: point
+    num: 2
+    title: '''That came out harsh.'''
+    body: Name it. Calmly. Then wait.
+  - kind: point
+    num: 3
+    title: '''Let''s keep it respectful.'''
+    body: One line. No lecture.
+  - kind: point
+    num: 4
+    title: Silence and a slow nod.
+    body: Sometimes nothing says most.
+  - kind: cta
+    title: Save this for the next rude moment.
+    button: Save
+  caption: 'Calm is the strongest reply.
+
+
+    Save it for the next rude moment.
+
+
+    #selfrespect #boundaries #thestillman #quietconfidence'
+- id: fri-reel
+  type: reel
+  date: 2026-12-04
+  time: '19:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Left on read
+  voiceover: Left on read. He didn't send another text. No 'did you see my message?' No checking her profile.
+    He put the phone in a drawer and went to the gym. If she answers, good. If not... that's an answer
+    too. His evening was never on hold. Follow for one small rep a day.
+  highlight:
+  - read
+  - another
+  - drawer
+  - answer
+  - evening
+  broll:
+  - phone on table dark
+  - hands phone message night
+  - gym weights
+  - man running night city
+  - city night rain window
+  caption: 'His evening was never on hold.
+
+
+    #dating #texting #overthinking #thestillman #quietconfidence'
+  tiktok_title: Left on read
+- id: fri-late
+  type: reel
+  date: 2026-12-04
+  time: '23:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Day 17 · The follow-up question
+  voiceover: Most conversations die after the first answer. Day seventeen... every time someone answers
+    him, he asks one more question about it. Not a new topic. Deeper into theirs. 'What made you choose
+    that?' One follow-up turns small talk into real talk. Day eighteen tomorrow. Follow so you don't miss
+    it.
+  highlight:
+  - answer
+  - one
+  - deeper
+  - follow-up
+  - real
+  broll:
+  - 'img: two coffee cups table'
+  - 'img: marble statue face'
+  - 'img: old books candle'
+  - 'img: marble bust light'
+  - 'img: quiet library'
+  - 'img: stone sculpture shadow'
+  - 'img: classical sculpture dark'
+  - 'img: night window rain'
+  caption: 'The 30-Day Rebuild — Day 17. One more question. Deeper into theirs.
+
+
+    #30dayrebuild #conversation #listening #thestillman'
+  tiktok_title: Day 17 · The follow-up question
+  caption_words: 3
+  caption_lower: true
+  caption_style: serif_italic
+  grade: mono
+  allow_statues: true
+- id: sat-carousel-am
+  type: carousel
+  date: 2026-12-05
+  time: '10:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 4 signs of a steady partner
+  slides:
+  - kind: cover
+    title: 4 signs of a steady partner
+    subtitle: The quiet kind of love.
+  - kind: point
+    num: 1
+    title: He keeps small promises.
+    body: Texts back when he said he would.
+  - kind: point
+    num: 2
+    title: He argues to solve, not win.
+    body: Same team, even in a fight.
+  - kind: point
+    num: 3
+    title: He's the same in public.
+    body: No show. No coldness.
+  - kind: point
+    num: 4
+    title: He asks, then remembers.
+    body: Her answers come back weeks later.
+  - kind: cta
+    title: Save this for the one who matters.
+    button: Save
+  caption: 'Steady is the most attractive thing.
+
+
+    Save it for the one who matters.
+
+
+    #relationships #love #thestillman #quietconfidence'
+- id: sat-mid
+  type: reel
+  date: 2026-12-05
+  time: '13:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Loud bar, low voice
+  voiceover: In a loud bar, shouting sounds nervous. He does the opposite. He leans in a little. Drops
+    his voice... lower and slower. Short sentences. A pause after each. She leans in too. Now the conversation
+    belongs to the two of them. Low and slow cuts through noise. Follow for one small rep a day.
+  highlight:
+  - loud
+  - leans
+  - lower
+  - slower
+  - pause
+  broll:
+  - bar night drinks
+  - cocktail glass bar counter
+  - city nightlife street
+  - bar lights bokeh
+  - couple silhouette night city
+  caption: 'Lean in. Lower. Slower.
+
+
+    #dating #voice #bodylanguage #thestillman #quietconfidence'
+  tiktok_title: Loud bar, low voice
+- id: sat-carousel-pm
+  type: carousel
+  date: 2026-12-05
+  time: '16:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'Sitting across from her: 4 body rules'
+  slides:
+  - kind: cover
+    title: 'Sitting across from her: 4 body rules'
+    subtitle: The table says everything.
+  - kind: point
+    num: 1
+    title: Phone off the table.
+    body: Not face down. Gone.
+  - kind: point
+    num: 2
+    title: Forearms on the table.
+    body: Open, not crossed.
+  - kind: point
+    num: 3
+    title: Feet still.
+    body: No tapping, no bouncing.
+  - kind: point
+    num: 4
+    title: Lean in when she talks.
+    body: Lean back when he does.
+  - kind: cta
+    title: Save this for the next date.
+    button: Save
+  caption: 'Calm on a date is a body thing.
+
+
+    Save it for the next date.
+
+
+    #dating #bodylanguage #thestillman #quietconfidence'
+- id: sat-reel
+  type: reel
+  date: 2026-12-05
+  time: '19:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: He doesn't wait for January
+  voiceover: Everyone is waiting for January. He started today. No announcement. No perfect plan. One
+    small rep... every day of December. Ten pages. Twenty minutes. One saved note. On January first, the
+    others begin. He's already a month in. Quiet ambition doesn't need a date. Follow for one small rep
+    a day.
+  highlight:
+  - January
+  - today
+  - December
+  - month
+  - ambition
+  broll:
+  - calendar desk notebook
+  - book reading coffee
+  - man running winter morning
+  - snow city street night
+  - desk lamp night notebook
+  caption: 'On January first, he''s already a month in.
+
+
+    #quietambition #discipline #mindset #thestillman #quietconfidence'
+  tiktok_title: He doesn't wait for January
+- id: sat-late
+  type: reel
+  date: 2026-12-05
+  time: '23:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Day 18 · Saying no once
+  voiceover: Every yes means less without a no. Day eighteen... he says no once today. To one request
+    he'd normally swallow. Calm. Short. No excuse. 'I can't take that on.' Then silence. Nothing collapses.
+    And from now on... his yes starts meaning something. Day nineteen tomorrow. Follow so you don't miss
+    it.
+  highlight:
+  - 'yes'
+  - 'no'
+  - calm
+  - excuse
+  - meaning
+  broll:
+  - 'img: stone wall shadow'
+  - 'img: marble statue face'
+  - 'img: closed door light'
+  - 'img: marble bust profile'
+  - 'img: mountain cliff fog'
+  - 'img: candle flame dark'
+  - 'img: classical sculpture light'
+  - 'img: calm sea night'
+  caption: 'The 30-Day Rebuild — Day 18. One calm no. No excuse.
+
+
+    #30dayrebuild #boundaries #selfrespect #thestillman'
+  tiktok_title: Day 18 · Saying no once
+  caption_words: 3
+  caption_lower: true
+  caption_style: serif_italic
+  grade: mono
+  allow_statues: true
+- id: sun-carousel-am
+  type: carousel
+  date: 2026-12-06
+  time: '10:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'After a bad day: 4 ways to reset'
+  slides:
+  - kind: cover
+    title: 'After a bad day: 4 ways to reset'
+    subtitle: Bad days end. He makes sure of it.
+  - kind: point
+    num: 1
+    title: Walk for twenty minutes.
+    body: Leave the day on the street.
+  - kind: point
+    num: 2
+    title: Write one line about it.
+    body: Out of the head, onto paper.
+  - kind: point
+    num: 3
+    title: Fix one small thing.
+    body: Dishes, bag, desk. Control returns.
+  - kind: point
+    num: 4
+    title: Bed on time.
+    body: Tomorrow needs a rested man.
+  - kind: cta
+    title: Save this for the next bad day.
+    button: Save
+  caption: 'One bad day is not a bad week.
+
+
+    Save it for the next bad day.
+
+
+    #resilience #mindset #thestillman #quietconfidence'
+- id: sun-mid
+  type: reel
+  date: 2026-12-06
+  time: '13:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Nervous before the date
+  voiceover: Nervous before a date means it matters. He doesn't fight the feeling. He arrives ten minutes
+    early. Walks once around the block. Picks the seat facing the door. Orders water. By the time she
+    walks in... the nerves have somewhere to go. Calm is mostly preparation. Follow for one small rep
+    a day.
+  highlight:
+  - nervous
+  - matters
+  - early
+  - block
+  - preparation
+  broll:
+  - city street evening walking
+  - restaurant table evening
+  - glass of water table
+  - cafe window evening
+  - city night lights
+  caption: 'Ten minutes early. Once around the block.
+
+
+    #dating #firstdate #nerves #thestillman #quietconfidence'
+  tiktok_title: Nervous before the date
+- id: sun-carousel-pm
+  type: carousel
+  date: 2026-12-06
+  time: '16:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: 'First day at a new job: 4 calm rules'
+  slides:
+  - kind: cover
+    title: 'First day at a new job: 4 calm rules'
+    subtitle: First impressions last months.
+  - kind: point
+    num: 1
+    title: Arrive ten minutes early.
+    body: Not thirty. Not on the dot.
+  - kind: point
+    num: 2
+    title: Learn three names by noon.
+    body: Say them back once.
+  - kind: point
+    num: 3
+    title: Ask more than he tells.
+    body: '''How do you usually do this?'''
+  - kind: point
+    num: 4
+    title: Eat lunch with someone.
+    body: Not at the desk alone.
+  - kind: cta
+    title: Save this before the first day.
+    button: Save
+  caption: 'The first week sets the tone.
+
+
+    Save it before the first day.
+
+
+    #career #newjob #work #thestillman'
+- id: sun-reel
+  type: reel
+  date: 2026-12-06
+  time: '19:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: He forgot the name in seconds
+  voiceover: He forgot the name ten seconds later. He didn't fake it all night. He said... 'Sorry, tell
+    me your name again. I want to get it right.' Then he used it once. Admitting it takes two seconds.
+    Faking it takes the whole evening. Follow for one small rep a day.
+  highlight:
+  - forgot
+  - fake
+  - again
+  - right
+  - seconds
+  broll:
+  - party people talking night
+  - hands holding drink
+  - handshake close up
+  - city night street
+  - friends bar evening
+  caption: 'Two seconds to admit it. A whole evening to fake it.
+
+
+    #socialskills #networking #conversation #thestillman'
+  tiktok_title: He forgot the name in seconds
+- id: sun-late
+  type: reel
+  date: 2026-12-06
+  time: '23:30'
+  platforms:
+  - instagram
+  - tiktok
+  title: Day 19 · The calm text
+  voiceover: His texts should sound like his voice. Day nineteen... before sending anything important,
+    he reads it once out loud. Three questions? Cut to one. Exclamation marks? None. Apologies? Gone.
+    Short, warm, clear. Then he sends it... and puts the phone down. Day twenty tomorrow. Follow so you
+    don't miss it.
+  highlight:
+  - texts
+  - voice
+  - loud
+  - clear
+  - down
+  broll:
+  - 'img: phone on table dark'
+  - 'img: marble statue face'
+  - 'img: notebook pen dark'
+  - 'img: marble bust light'
+  - 'img: night window city'
+  - 'img: still water reflection'
+  - 'img: classical sculpture shadow'
+  - 'img: candle book dark'
+  caption: 'The 30-Day Rebuild — Day 19. Read it out loud. Then send.
+
+
+    #30dayrebuild #texting #communication #thestillman'
+  tiktok_title: Day 19 · The calm text
+  caption_words: 3
+  caption_lower: true
+  caption_style: serif_italic
+  grade: mono
+  allow_statues: true
