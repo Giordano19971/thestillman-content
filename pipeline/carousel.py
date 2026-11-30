@@ -108,10 +108,36 @@ def keywords(title, given=None):
     return {max(cand, key=len)} if cand else set()
 
 
+def photo_ground(path):
+    """Full-bleed photo (cover-cropped to 4:5) with a dark top-to-middle gradient so text reads."""
+    from pathlib import Path
+    p = Path(path)
+    if not p.is_absolute():
+        p = Path(__file__).resolve().parent.parent / p
+    ph = Image.open(p).convert("RGB")
+    r = max(W / ph.width, H / ph.height)
+    ph = ph.resize((int(ph.width * r + 1), int(ph.height * r + 1)), Image.LANCZOS)
+    x0, y0 = (ph.width - W) // 2, (ph.height - H) // 2
+    ph = ph.crop((x0, y0, x0 + W, y0 + H))
+    shade = Image.new("L", (W, H), 0)
+    sd = ImageDraw.Draw(shade)
+    for y in range(H):
+        t = y / H
+        if t < 0.42:
+            a = 215
+        elif t < 0.72:
+            a = int(40 + 175 * (0.72 - t) / 0.30)
+        else:
+            a = 40
+        sd.line([(0, y), (W, y)], fill=a)
+    return Image.composite(Image.new("RGB", (W, H), (10, 10, 12)), ph, shade)
+
+
 def slide(s, idx, total, lang="en"):
     T = TEXT.get(lang, TEXT["en"])
     k = s["kind"]
-    im = ground(idx)
+    photo = s.get("image")
+    im = photo_ground(photo) if photo else ground(idx)
     d = ImageDraw.Draw(im)
     chrome(im, d, idx, total)
     if k == "cover":
@@ -122,7 +148,7 @@ def slide(s, idx, total, lang="en"):
         sub = s.get("subtitle", "")
         sf = font("Fraunces-600-Italic.ttf", 46)
         sh = block_height(sub, sf, W - 2 * M, 60) if sub else 0
-        y = max(250, (H - th - sh - 90) // 2 - 20)
+        y = 200 if photo else max(250, (H - th - sh - 90) // 2 - 20)
         y = text_block(d, (M, y), title, tf, INK, W - 2 * M, lh, accent=keywords(s["title"], s.get("accent")))
         d.rectangle([M, y + 34, M + 140, y + 40], fill=BRONZE)
         if sub:
@@ -137,6 +163,20 @@ def slide(s, idx, total, lang="en"):
         ax = x0 + 30 + d.textlength(chip, font=cf) + 16
         d.line([(ax, y0 + 29), (ax + 34, y0 + 29)], fill=BRONZE, width=4)
         d.polygon([(ax + 34, y0 + 19), (ax + 48, y0 + 29), (ax + 34, y0 + 39)], fill=BRONZE)
+    elif k == "point" and photo:
+        num = str(s["num"])
+        tf = font("Fraunces-600.ttf", 92)
+        bf = font("Inter-500.ttf", 52)
+        y = 210
+        d.rounded_rectangle([M, y, M + 96, y + 56], 28, fill=BRONZE)
+        nf = font("Inter-800.ttf", 30)
+        d.text((M + 48 - d.textlength(num.zfill(2), font=nf) / 2, y + 11), num.zfill(2), font=nf, fill=GROUND)
+        y = text_block(d, (M, y + 100), s["title"], tf, INK, W - 2 * M, 102)
+        if s.get("body"):
+            bh = block_height(s["body"], bf, W - 2 * M - 70, 70)
+            y += 36
+            d.rectangle([M, y, M + 6, y + bh - 14], fill=BRONZE)
+            text_block(d, (M + 40, y - 6), s["body"], bf, (225, 220, 210), W - 2 * M - 70, 70)
     elif k == "point":
         num = str(s["num"])
         # ghost number
