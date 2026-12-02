@@ -204,7 +204,12 @@ def slide(s, idx, total, lang="en"):
         y = max(280, (H - th - 420) // 2)
         # bookmark icon
         bx, by = M, y
-        d.polygon([(bx, by), (bx + 64, by), (bx + 64, by + 86), (bx + 32, by + 64), (bx, by + 86)], fill=BRONZE)
+        if s.get("comment"):
+            # speech bubble icon
+            d.rounded_rectangle([bx, by, bx + 96, by + 70], 18, fill=BRONZE)
+            d.polygon([(bx + 20, by + 66), (bx + 46, by + 66), (bx + 16, by + 94)], fill=BRONZE)
+        else:
+            d.polygon([(bx, by), (bx + 64, by), (bx + 64, by + 86), (bx + 32, by + 64), (bx, by + 86)], fill=BRONZE)
         y = text_block(d, (M, y + 130), s["title"], tf, INK, W - 2 * M, 110)
         bf = font("Inter-800.ttf", 36); label = "SAVE IT" if s.get("button", "Save") == "Save" else s["button"].upper()
         bw = d.textlength(label, font=bf) + 96
