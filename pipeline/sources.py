@@ -160,6 +160,7 @@ def pixabay_image_clip(query, used_ids, dest, allow_statues=False, seconds=8):
     return dest, {"pixabay_image_id": h["id"], "author": h.get("user"), "url": h.get("pageURL")}
 
 def local_photo_clip(path, dest, seconds=8):
+    import subprocess
     """Slow push-in clip (9:16) from one of our own brand photos (brand/photos/...)."""
     from pathlib import Path
     p = Path(path)
