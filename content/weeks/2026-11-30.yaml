@@ -1189,3 +1189,40 @@ posts:
   caption_style: serif_italic
   grade: mono
   allow_statues: true
+# --- Extra reel requested by owner (manual upload) ---
+- id: wed-winter-arc
+  type: reel
+  style: v2
+  date: 2026-12-02
+  time: '23:59'
+  platforms:
+  - tiktok
+  voice_settings:
+    speed: 1.12
+    style: 0.3
+  title: His winter arc started today
+  tiktok_title: His winter arc started today
+  voiceover: Everyone is waiting for January. He started today. No announcement. No new account. Three workouts a week... never skipped. Phone out of the bedroom. One goal for the new year... not ten. And he still sees his friends. Thirty days of quiet work. Because when January comes... everyone is waiting. He already started.
+  highlight:
+  - today
+  - three
+  - phone
+  - goal
+  - quiet
+  - started
+  broll:
+  - man running city dawn
+  - gym barbell dark
+  - man tying shoes morning
+  - phone night table
+  - notebook writing desk lamp
+  - friends walking night city
+  - snow city street night
+  - sunrise city skyline
+  caption: 'Everyone waits for January. You have 30 days head start. ❄️
+
+
+    Type IN if you start today 👇
+
+
+    #winterarc #discipline #selfimprovement #thestillman #quietconfidence'
