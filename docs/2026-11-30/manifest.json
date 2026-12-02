@@ -1275,6 +1275,59 @@
         }
       ],
       "music": "lofi-rhodes.mp3"
+    },
+    "wed-winter-arc": {
+      "date": "2026-12-02",
+      "time": "23:59",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "caption": "Everyone waits for January. You have 30 days head start. ❄️\n\nType IN if you start today 👇\n\n#winterarc #discipline #selfimprovement #thestillman #quietconfidence",
+      "title": "His winter arc started today",
+      "tiktok_title": "His winter arc started today",
+      "video": "https://giordano19971.github.io/thestillman-content/2026-11-30/wed-winter-arc.mp4",
+      "cover": "https://giordano19971.github.io/thestillman-content/2026-11-30/wed-winter-arc-cover.jpg",
+      "duration": 27.0,
+      "broll_credits": [
+        {
+          "photo": "disciplina-corsa-ponte-alba.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "lavoro-ufficio-citta-notte.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "disciplina-lacci-alba.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "disciplina-bilanciere-palestra.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "riflessione-letto-lampada.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "disciplina-quaderno-lampada.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "presenza-stretta-di-mano.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "disciplina-bende-boxe.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "resilienza-lungomare-alba.png",
+          "author": "The Still Man"
+        }
+      ],
+      "music": "lofi-rhodes.mp3"
     }
   },
   "pexels_used": [
