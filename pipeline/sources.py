@@ -159,10 +159,26 @@ def pixabay_image_clip(query, used_ids, dest, allow_statues=False, seconds=8):
         return pixabay_image_clip(query, used_ids, dest, allow_statues, seconds)
     return dest, {"pixabay_image_id": h["id"], "author": h.get("user"), "url": h.get("pageURL")}
 
+def local_photo_clip(path, dest, seconds=8):
+    """Slow push-in clip (9:16) from one of our own brand photos (brand/photos/...)."""
+    from pathlib import Path
+    p = Path(path)
+    if not p.is_absolute():
+        p = Path(__file__).resolve().parent.parent / p
+    frames = seconds * 30
+    vf = ("scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
+          f"zoompan=z='1+0.12*on/{frames}':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(p), "-vf", vf, "-frames:v", str(frames),
+                    "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(dest)], check=True)
+    return dest, {"photo": p.name, "author": "The Still Man"}
+
+
 def broll_video(query, used_ids, dest, allow_statues=False):
     """Pexels when a key is configured, otherwise Pixabay. A query starting with "img:" uses a slow-zoom photo."""
     if query.startswith("img:"):
         return pixabay_image_clip(query[4:].strip(), used_ids, dest, allow_statues)
+    if query.startswith("photo:"):
+        return local_photo_clip(query[6:].strip(), dest)
     if PEXELS_KEY:
         try:
             return pexels_video(query, used_ids, dest)
