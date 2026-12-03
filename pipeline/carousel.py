@@ -108,7 +108,7 @@ def keywords(title, given=None):
     return {max(cand, key=len)} if cand else set()
 
 
-def photo_ground(path):
+def photo_ground(path, strength=1.0):
     """Full-bleed photo (cover-cropped to 4:5) with a dark top-to-middle gradient so text reads."""
     from pathlib import Path
     p = Path(path)
@@ -129,7 +129,7 @@ def photo_ground(path):
             a = int(40 + 175 * (0.72 - t) / 0.30)
         else:
             a = 40
-        sd.line([(0, y), (W, y)], fill=a)
+        sd.line([(0, y), (W, y)], fill=int(a * strength))
     return Image.composite(Image.new("RGB", (W, H), (10, 10, 12)), ph, shade)
 
 
@@ -137,7 +137,7 @@ def slide(s, idx, total, lang="en"):
     T = TEXT.get(lang, TEXT["en"])
     k = s["kind"]
     photo = s.get("image")
-    im = photo_ground(photo) if photo else ground(idx)
+    im = photo_ground(photo, s.get("shade", 1.0)) if photo else ground(idx)
     d = ImageDraw.Draw(im)
     chrome(im, d, idx, total)
     if k == "cover":
