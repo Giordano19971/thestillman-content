@@ -1,0 +1,55 @@
+{
+  "week": "2026-12-07",
+  "posts": {
+    "mon-natale-reel": {
+      "date": "2026-12-07",
+      "time": "23:59",
+      "type": "reel",
+      "platforms": [
+        "tiktok"
+      ],
+      "caption": "La domanda arriva sempre. 🎄\n\nQual è quella che ti fanno ogni anno? Scrivila 👇\n\n#natale #parenti #cenadinatale #sicurezzainsestessi #thestillman",
+      "title": "La domanda dei parenti a Natale",
+      "tiktok_title": "La domanda dei parenti a Natale",
+      "video": "https://giordano19971.github.io/thestillman-content/2026-12-07/mon-natale-reel.mp4",
+      "cover": "https://giordano19971.github.io/thestillman-content/2026-12-07/mon-natale-reel-cover.jpg",
+      "duration": 27.42,
+      "broll_credits": [
+        {
+          "photo": "relazioni-caffe-pioggia.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "comunicazione-mani-aperte.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "presenza-porta-luce.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "relazioni-mani-caffe.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "riflessione-letto-lampada.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "lavoro-ufficio-tramonto.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "relazioni-ombrello-pioggia.png",
+          "author": "The Still Man"
+        },
+        {
+          "photo": "resilienza-lungomare-alba.png",
+          "author": "The Still Man"
+        }
+      ],
+      "music": "felt-piano-ambient.mp3"
+    }
+  },
+  "pexels_used": []
+}
