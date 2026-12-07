@@ -1,0 +1,38 @@
+week: 2026-12-07
+# Manual-upload week (auto publishing paused). Italian content.
+posts:
+- id: mon-natale-reel
+  type: reel
+  style: v2
+  date: 2026-12-07
+  time: '23:59'
+  platforms:
+  - tiktok
+  voice_settings:
+    speed: 1.1
+    style: 0.3
+  title: La domanda dei parenti a Natale
+  tiktok_title: La domanda dei parenti a Natale
+  voiceover: Cena di Natale. La zia lo guarda e chiede... "E la fidanzata?" Tutti si girano. Lui non si agita. Non si giustifica. Sorride e dice... "Quando arriva quella giusta, sarai la prima a saperlo." Poi le chiede del suo viaggio. Fine della discussione. Perché a Natale... la zia lo guarda e chiede.
+  highlight:
+  - fidanzata
+  - agita
+  - sorride
+  - giusta
+  - viaggio
+  broll:
+  - 'photo: brand/photos/relazioni-caffe-pioggia.png'
+  - 'photo: brand/photos/comunicazione-mani-aperte.png'
+  - 'photo: brand/photos/presenza-porta-luce.png'
+  - 'photo: brand/photos/relazioni-mani-caffe.png'
+  - 'photo: brand/photos/riflessione-letto-lampada.png'
+  - 'photo: brand/photos/lavoro-ufficio-tramonto.png'
+  - 'photo: brand/photos/relazioni-ombrello-pioggia.png'
+  - 'photo: brand/photos/resilienza-lungomare-alba.png'
+  caption: 'La domanda arriva sempre. 🎄
+
+
+    Qual è quella che ti fanno ogni anno? Scrivila 👇
+
+
+    #natale #parenti #cenadinatale #sicurezzainsestessi #thestillman'
