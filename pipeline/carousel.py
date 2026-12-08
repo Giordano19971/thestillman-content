@@ -198,6 +198,33 @@ def slide(s, idx, total, lang="en"):
             y += 40
             d.rectangle([M, y, M + 6, y + bh - 14], fill=BRONZE)
             text_block(d, (M + 40, y - 6), s["body"], bf, (205, 200, 191), W - 2 * M - 70, 72)
+    elif k == "versus":
+        # Before / after: red "no" line vs bronze "yes" line, stacked
+        RED = (196, 92, 80)
+        y = 200
+        if s.get("title"):
+            y = text_block(d, (M, y), s["title"], font("Fraunces-600.ttf", 70), INK, W - 2 * M, 80) + 40
+        for lab, txt, col in ((s.get("bad_label", "INSICURO"), s["bad"], RED), (s.get("good_label", "SICURO"), s["good"], BRONZE)):
+            lf = font("Inter-800.ttf", 30)
+            d.rounded_rectangle([M, y, M + d.textlength(lab, font=lf) + 40, y + 50], 25, outline=col, width=3)
+            d.text((M + 20, y + 8), lab, font=lf, fill=col)
+            y += 80
+            bf = font("Fraunces-600.ttf", 62)
+            h = block_height(txt, bf, W - 2 * M - 40, 74)
+            d.rectangle([M, y, M + 6, y + h - 10], fill=col)
+            y = text_block(d, (M + 36, y - 4), txt, bf, INK if col == BRONZE else (190, 180, 170), W - 2 * M - 40, 74) + 70
+        if s.get("body"):
+            text_block(d, (M, y), s["body"], font("Inter-500.ttf", 40), MUTED, W - 2 * M, 54)
+    elif k == "summary":
+        y = 190
+        d.text((M, y), s.get("label", "RIASSUNTO").upper(), font=font("Inter-800.ttf", 30), fill=BRONZE)
+        y = text_block(d, (M, y + 56), s["title"], font("Fraunces-600.ttf", 76), INK, W - 2 * M, 86) + 40
+        d.rectangle([M, y, W - M, y + 2], fill=LINE); y += 44
+        for i, it in enumerate(s["items"], 1):
+            d.text((M, y - 4), str(i), font=font("Fraunces-600.ttf", 56), fill=BRONZE)
+            y = text_block(d, (M + 70, y), it, font("Inter-500.ttf", 44), INK, W - 2 * M - 70, 58) + 34
+        if s.get("body"):
+            text_block(d, (M, H - 230), s["body"], font("Inter-800.ttf", 34), BRONZE, W - 2 * M, 46)
     elif k == "cta":
         tf = font("Fraunces-600.ttf", 100)
         th = block_height(s["title"], tf, W - 2 * M, 110)
